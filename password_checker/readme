@@ -1,0 +1,55 @@
+# Password Generator & Strength Checker
+
+A Java console application that generates secure passwords and analyzes password strength.
+
+## Features
+
+- **Password Generation**: Customizable length (8-50 chars) with options for uppercase, numbers, and symbols
+- **Strength Analysis**: Scores passwords 0-100 with visual progress bar
+- **Smart Recommendations**: Provides specific improvement suggestions
+- **Interactive Menu**: Easy-to-use console interface
+
+## Quick Start
+
+```bash
+javac PasswordGenerator.java
+java PasswordGenerator
+```
+
+## Sample Output
+
+```
+🔐 Generated Password:
+┌──────────────────┐
+│ Kp9@mX3$nR7!qW2Z │
+└──────────────────┘
+
+📈 PASSWORD STRENGTH: 100/100
+Status: 🟢 VERY STRONG
+Strength Bar: [██████████]
+```
+
+## Strength Scoring
+
+| Criteria | Points |
+|----------|--------|
+| Length ≥ 8 chars | +25 |
+| Length ≥ 12 chars | +25 |
+| Lowercase letters | +10 |
+| Uppercase letters | +10 |
+| Numbers | +15 |
+| Symbols | +15 |
+
+## Key Java Concepts
+
+- String manipulation and StringBuilder
+- Random number generation
+- Regular expressions for validation
+- Scanner input handling
+- Method organization and modular design
+- Control flow (switch, loops)
+
+## Requirements
+
+- Java 8+
+- No external dependencies
